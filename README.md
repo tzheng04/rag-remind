@@ -4,7 +4,7 @@ Structured data is stored in Supabase/PostgreSQL and support retrieval through a
 
 ## Reducing token usages
 When a message is sent in the channel, Reminder Bot reads it and uses regex to look for notable features like specific keywords, dates, and times.  
-See ![parse.py](./src/functions/parse.py) to see the keywords and more.  
+See [parse.py](./src/functions/parse.py) to see the keywords and more.  
 
 ## Current state
 ![Extract reminders from natural language using LLM](./examples/save_reminder.png)  
